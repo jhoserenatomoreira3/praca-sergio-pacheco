@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Praça Sérgio Pacheco – Uberlândia</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="loge.jpeg">
+
+  <style>
+   
+   body {
+      font-family: 'Inter', sans-serif;
+      background-color: #d0f0c0;
+      color: #1b3c2e;
+      scroll-behavior: smooth;
+    }
+
+    .navbar {
+      background-color: #2e7d32;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .navbar-brand {
+      font-weight: 700;
+      font-size: 1.6rem;
+      color: #ffffff;
+    }
+
+    .nav-link {
+      color: #ffffff !important;
+      font-weight: 500;
+      margin-left: 1rem;
+    }
+
+    .nav-link:hover {
+      color: #c8e6c9 !important;
+    }
+
+    .dark-toggle {
+      position: fixed;
+      top: 1rem;
+      right: 1rem;
+      z-index: 9999;
+    }
+
+    .hero {
+      height: 100vh;
+      background-image: url('nht.jpeg');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      padding: 2rem;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      font-weight: 800;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      margin-bottom: 2rem;
+    }
+
+    .section {
+      padding: 5rem 2rem;
+    }
+
+    .section h2 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 2rem;
+      color: #3fce46;
+    }
+
+    .section p, .section li {
+      font-size: 1.15rem;
+      line-height: 1.8;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .card {
+      background-color: #59d546;
+      border: none;
+      border-radius: 16px;
+      padding: 2rem;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    }
+
+    .card i {
+      color: #48d24e;
+      margin-bottom: 1rem;
+    }
+
+    iframe {
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      margin-top: 2rem;
+    }
+
+    footer {
+      background-color: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    .carousel-inner img {
+      height: 500px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+
+<button class="btn btn-outline-dark dark-toggle" onclick="toggleTheme()">🌙</button>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">Praça Sérgio Pacheco</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#historia">História</a></li>
+        <li class="nav-item"><a class="nav-link" href="#atracoes">Atrações</a></li>
+        <li class="nav-item"><a class="nav-link" href="#localizacao">Localização</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Praça Sérgio Pacheco</h1>
+    <small class="hero-subtext">“Um espaço urbano que respira cultura e comunidade.”</small>
+    <p>Cultura, natureza e lazer no coração de Uberlândia</p>
+    <a href="#atracoes" class="btn-hero">Explorar atrações</a>
+  </div>
+</section>
+
+<style>
+  .hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                url('nht.jpeg') center/cover no-repeat;
+    color: #fff;
+    text-align: center;
+    padding: 60px 20px;
+    position: relative;
+    overflow: hidden;
+    min-height: 60vh;
+
+  }
+
+  .hero-content {
+    max-width: 700px;
+    margin: 0 auto;
+    animation: fadeIn 1.5s ease;
+    z-index: 1;
+    position: relative;
+  }
+
+.hero h1 {
+  font-size: 2.4em;
+}
+.hero p {
+  font-size: 1.1em;
+}
+
+
+
+
+  .hero-subtext {
+    display: block;
+    font-size: 1.1em;
+    font-style: italic;
+    margin-bottom: 25px;
+    opacity: 0.85;
+    font-family: 'Lato', sans-serif;
+  }
+
+  .hero p {
+    font-size: 1.2em;
+    font-family: 'Lato', sans-serif;
+    margin-bottom: 30px;
+    opacity: 0.9;
+  }
+
+  .btn-hero {
+    background-color: transparent;
+    border: 2px solid #fff;
+    color: #fff;
+    padding: 10px 24px;
+    font-size: 1em;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+  }
+
+  .btn-hero:hover {
+    background-color: #fff;
+    color: #2E7D32;
+    transform: scale(1.05);
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @media (max-width: 600px) {
+    .hero h1 {
+      font-size: 2em;
+    }
+    .hero-subtext {
+      font-size: 1em;
+    }
+    .hero p {
+      font-size: 1em;
+    }
+    .btn-hero {
+      padding: 8px 20px;
+      font-size: 0.95em;
+    }
+  }
+</style>
+
+
+
+<section id="historia" class="section bg-white">
+  <div class="container text-center">
+    <h2 class="mb-5">História da Praça</h2>
+    <div class="row g-4 justify-content-center">
+      
+      <!-- Década de 1970 -->
+      <div class="col-md-4">
+        <img src="tttttt.png" class="img-fluid rounded shadow" alt="Praça nos anos 1970">
+        <p class="mt-2"><strong>Década de 1970 – Projeto original</strong></p>
+        <p>A praça foi projetada como ponto de encontro da comunidade.</p>
+        <a href="historia-1970.html" class="btn btn-primary">Saiba mais</a>
+      </div>
+
+      <!-- atual-->
+      <div class="col-md-4">
+        <img src="lllll.png" class="img-fluid rounded shadow" alt="Reformas na praça">
+        <p class="mt-2"><strong>Atual</strong></p>
+        <p>Ao longo dos anos, recebeu melhorias estruturais e novos espaços de lazer.</p>
+        <a href="historia-reformas.html" class="btn btn-primary">Saiba mais</a>
+      </div>
+
+      <!-- Revitalização  -->
+      <div class="col-md-4">
+        <img src="pppp.png" class="img-fluid rounded shadow" alt="Praça atualmente">
+        <p class="mt-2"><strong>Revitalização</strong></p>
+        <p>Recentemente, passou por revitalização com áreas verdes ampliadas.</p>
+        <a href="historia-atual.html" class="btn btn-primary">Saiba mais</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<section id="galeria" class="section bg-white">
+  <div class="container">
+    <h2 class="text-center mb-4">fotos da Praça</h2>
+    <div id="carouselPraça" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner rounded shadow">
+        <div class="carousel-item active">
+          <img src="OIP.webp" class="d-block w-100" alt="Praça 1">
+        </div>
+        <div class="carousel-item">
+          <img src="pk.jpg" class="d-block w-100" alt="Praça 2">
+        </div>
+        <div class="carousel-item">
+          <img src="R.jpeg" class="d-block w-100" alt="Praça 3">
+        </div>
+        <div class="carousel-item">
+    <img src="quadra.jpeg" class="d-block w-100" alt="Praça 2">
+  </div>
+  <div class="carousel-item">
+    <img src="tp.jpeg" class="d-block w-100" alt="Praça 3">
+  </div>
+  <div class="carousel-item">
+    <img src="sydg.jpeg" class="d-block w-100" alt="Praça 4">
+  </div>
+  <div class="carousel-item">
+    <img src="parquin.jpeg" class="d-block w-100" alt="Praça 5">
+  </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselPraça" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselPraça" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="atracoes" class="section bg-white">
+  <div class="container">
+    <h2 class="mb-4 text-center">Atrações da Praça</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 text-center">
+          <div class="card-body">
+            <i class="fas fa-futbol fa-2x mb-3"></i>
+            <h5 class="card-title">Quadras de Futebol</h5>
+            <p class="card-text">Espaços para prática esportiva com estrutura moderna.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 text-center">
+          <div class="card-body">
+            <i class="fas fa-child fa-2x mb-3"></i>
+            <h5 class="card-title">Parque Infantil</h5>
+            <p class="card-text">Brinquedos inclusivos e seguros para todas as idades.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 text-center">
+          <div class="card-body">
+            <i class="fas fa-wifi fa-2x mb-3"></i>
+            <h5 class="card-title">Wi-Fi Gratuito</h5>
+            <p class="card-text">Conectividade disponível em toda a área da praça para visitantes e moradores.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="localizacao" class="section bg-white"> <div class="container"> <h2 class="mb-4 text-center">Localização</h2> <p class="text-center"> A Praça Sérgio Pacheco está situada entre as avenidas <strong>Fernando Vilela</strong>, <strong>João Pessoa</strong>, <strong>Américo Salvador Tangari</strong> e <strong>Cipriano Del Fávero</strong>, no centro de Uberlândia. </p> <div class="ratio ratio-16x9 mt-4 rounded shadow"> <iframe src="https://www.google.com/maps?q=Praça+Sérgio+Pacheco,+Uberlândia&output=embed" allowfullscreen loading="lazy" ></iframe> </div>
+ </div>
+ </section>
+
+
+
+<footer style="background-color: #d4eac7; color: #333; padding: 30px 20px; text-align: center; font-size: 0.95rem; border-top: 1px solid #bbb;">
+  <!-- Logo centralizada -->
+  <div style="margin-bottom: 12px;">
+    <img src="loge.jpeg" alt="Logo Progamar" style="height: 50px; margin-right: 10px;">
+<img src="logo.jpeg" alt="Logo Habitar" style="height: 50px;">
+
+  </div>
+
+  <!-- Texto de crédito -->
+  <p style="margin-bottom: 8px;">Site desenvolvido por Progamar e Habitar</p>
+
+  <!-- Informações de contato -->
+  <p style="margin-bottom: 8px;">contato@praçasergiopacheco.com.br | (34) 99999-1234</p>
+  <p style="margin-bottom: 8px;">Uberlândia, MG – Brasil</p>
+
+  <!-- Créditos finais -->
+  <p style="font-size: 0.85rem; color: #555;">© 2025 Praça Sérgio Pacheco – Uberlândia</p>
+</footer>
+
+
+
+
+
+<script src="praça.js"></script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
+

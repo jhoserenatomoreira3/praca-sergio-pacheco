@@ -1,0 +1,63 @@
+.bloco-historia {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  align-items: flex-start;
+  margin: 60px auto;
+  max-width: 1000px;
+  padding: 20px;
+}
+
+.bloco-historia.invertido {
+  flex-direction: row-reverse;
+}
+
+.bloco-historia .imagem {
+  flex: 1 1 300px;
+  display: flex;
+  justify-content: center;
+}
+.bloco-historia {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  align-items: center; /* ← isso centraliza verticalmente */
+  margin-bottom: 50px;
+}
+.bloco-historia .imagem img {
+  max-width: 480px;
+  max-height: 300px;
+  width: auto;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.bloco-historia .imagem img {
+  width: 100%;
+  max-width: 480px; /* antes era 320px */
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+
+.bloco-historia .texto {
+  flex: 1 1 500px;
+  max-width: 600px;
+  text-align: justify;
+}
+
+.bloco-historia .texto h2 {
+  font-size: 1.6em;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.bloco-historia .texto p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}

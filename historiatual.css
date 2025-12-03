@@ -1,0 +1,50 @@
+.bloco-historia {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+
+.bloco-historia.invertido {
+  flex-direction: row-reverse;
+}
+
+.bloco-historia .imagem img {
+  width: 320px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.bloco-historia .texto {
+  max-width: 600px;
+  text-align: justify;
+}
+
+.bloco-historia .texto h2 {
+  font-size: 1.6em;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.bloco-historia .texto p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.bloco-historia .texto a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 15px;
+  background: #2c3e50;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.bloco-historia .texto a:hover {
+  background: #34495e;
+}
